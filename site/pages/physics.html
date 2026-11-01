@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <title>Physics | francescoschiavone.com</title>
-    <link rel="stylesheet" href="../styles.css">
-    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 </head>
 
 <body>
@@ -26,13 +26,13 @@
                     In 2023 I started a PhD in Bari on gamma-ray astrophysics with ground-based telescopes
                     and the Cherenkov Telescope Array Observatory (CTAO), which I obtained in 2026 by defending my thesis 
                     <i>Present and future constraints on axion-like particles from blazars: from current gamma-ray telescopes to the
-                    Cherenkov Telescope Array Observatory</i> (available <a href="../downloads/PhD_thesis_Schiavone.pdf">here</a>). 
+                    Cherenkov Telescope Array Observatory</i> (available <a href="/assets/downloads/PhD_thesis_Schiavone.pdf">here</a>). 
                     I am currently a research fellow at INFN Bari, working on Fermi-LAT data analysis and modelling of the Galactic 
                     diffuse gamma-ray emission due to the interactions of charged cosmic rays with the interstellar medium.<br><br>
                 </p>
                 <h3>Cherenkov telescopes</h3>
                 <figure style="width: 45%; padding: 0px 0px 5px 20px;float: right;">
-                    <img src="../images/IMG_2061.jpg" alt="" width=98%>
+                    <img src="/assets/images/IMG_2061.jpg" alt="" width=98%>
                     <figcaption><i>Segmented mirrors of the MAGIC-I telescope.</i></figcaption>
                 </figure>
                 <p>
@@ -61,7 +61,7 @@
                 <br>
                 <h3>Axion-like particles</h3>
                 <figure style="width: 40%; padding: 0px 20px 0px 0px;float: left;">
-                    <img src="../images/alp_jet.png" alt="" width=98%>
+                    <img src="/assets/images/alp_jet.png" alt="" width=98%>
                 </figure>
                 <p>
                     Axion-like particles (ALPs) are a class of hypothetical particles derived from the original axion model, proposed in the '70s in 
@@ -80,7 +80,7 @@
                     <br><br>
                 </p>
                 <h3>Curriculum vitae</h3>
-                <p>You can download my full academic CV in PDF format <a href="../downloads/Schiavone_CV.pdf">here</a>.&nbsp;A short version is available <a href="../downloads/CV_short.pdf">here</a>.</p>
+                <p>You can download my full academic CV in PDF format <a href="/assets/downloads/Schiavone_CV.pdf">here</a>.&nbsp;A short version is available <a href="../downloads/CV_short.pdf">here</a>.</p>
             </div>
         </main>
 
@@ -88,15 +88,15 @@
     </div>
 
     <script>
-        fetch("/header.html")
+        fetch("../components/header.html")
             .then(response => response.text())
             .then(data => document.getElementById("header").innerHTML = data);
 
-        fetch("/nav.html")
+        fetch("../components/nav.html")
             .then(response => response.text())
             .then(data => document.getElementById("nav").innerHTML = data);
 
-        fetch("/footer.html")
+        fetch("../components/footer.html")
             .then(response => response.text())
             .then(data => document.getElementById("footer").innerHTML = data);
     </script>

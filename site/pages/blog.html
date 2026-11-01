@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <title>Blog | francescoschiavone.com</title>
-    <link rel="stylesheet" href="../styles.css">
-    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 </head>
 
 <body>
@@ -22,7 +22,7 @@
                 <i>Posted on August 1st, 2026</i>
                 <br><br>
                 <figure style="width: 45%; padding: 0px 5px 0px 20px;float: right;">
-                    <img src="posts/images/atlantios-message-in-a-bottle-3437294.jpg" alt="" width=98%>
+                    <img src="/assets/images/blog_posts/atlantios-message-in-a-bottle-3437294.jpg" alt="" width=98%>
                     <figcaption style="font-size: 10pt"><i>Image credits: <a href="https://pixabay.com/photos/message-in-a-bottle-sea-wreck-3437294/">Atlantios/Pixabay.com</a></i></figcaption>
                 </figure>
                 <p>
@@ -67,15 +67,15 @@
     </div>
 
     <script>
-        fetch("/header.html")
+        fetch("../components/header.html")
             .then(response => response.text())
             .then(data => document.getElementById("header").innerHTML = data);
 
-        fetch("/nav.html")
+        fetch("../components/nav.html")
             .then(response => response.text())
             .then(data => document.getElementById("nav").innerHTML = data);
 
-        fetch("/footer.html")
+        fetch("../components/footer.html")
             .then(response => response.text())
             .then(data => document.getElementById("footer").innerHTML = data);
     </script>

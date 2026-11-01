@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <title>Francesco Schiavone's personal page</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 </head>
 
 <body>
@@ -17,7 +17,7 @@
         <main>
             <div>
                 <figure style="width: 40%;">
-                    <img src="images/20240309_142734.jpg" alt="" width=98% style="border-radius: 50%;padding: 0px 20px 0px 0px;float: left;">
+                    <img src="/assets/images/20240309_142734.jpg" alt="" width=98% style="border-radius: 50%;padding: 0px 20px 0px 0px;float: left;">
                 </figure>
                 <p>
                     <h3>Welcome!<br></h3>
@@ -40,15 +40,15 @@
     </div>
 
         <script>
-        fetch("/header.html")
+        fetch("/components/header.html")
             .then(response => response.text())
             .then(data => document.getElementById("header").innerHTML = data);
 
-        fetch("/nav.html")
+        fetch("/components/nav.html")
             .then(response => response.text())
             .then(data => document.getElementById("nav").innerHTML = data);
 
-        fetch("/footer.html")
+        fetch("/components/footer.html")
             .then(response => response.text())
             .then(data => document.getElementById("footer").innerHTML = data);
     </script>
