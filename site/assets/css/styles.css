@@ -97,6 +97,11 @@ h3 {
     font-weight: normal;
 }
 
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600&display=swap');
+code {
+    font-family: "Roboto Mono", monospace
+}
+
 /* Common page elements */
 #header {
     padding: 0px 10%;
